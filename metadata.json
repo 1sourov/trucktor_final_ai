@@ -1,0 +1,6 @@
+{
+  "name": "ট্রাক্টর বন্ধু",
+  "description": "চাষের সাথী, কৃষকের বন্ধু — ড্রাইভার, মালিক ও অ্যাডমিন প্যানেল সহ কৃষি ট্রাক্টর হিসাব, তেল ও অবস্থান ব্যবস্থাপনা অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
